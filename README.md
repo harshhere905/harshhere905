@@ -99,17 +99,32 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=harshhere905&theme=highcontrast&hide_border=true&count_private=false" height="170"/>
+<table>
+<tr>
+<td>
 
+<img src="https://github-readme-stats.shion.dev/api?username=harshhere905&theme=chartreuse-dark&hide_border=true&show_icons=true" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=harshhere905&theme=highcontrast&hide_border=true" height="170"/>
-<br/>
-<br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshhere905&theme=highcontrast&hide_border=true&layout=compact" height="150"/>
+</td>
+<td>
+
+<img src="https://streak-stats.demolab.com?user=harshhere905&theme=chartreuse-dark&hide_border=true" />
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=harshhere905&layout=compact&theme=chartreuse-dark&hide_border=true" />
+
+</td>
+</tr>
+</table>
 
 <br/>
-<br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=harshhere905&theme=github-dark" width="100%"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=harshhere905&theme=chartreuse-dark&hide_border=true" width="100%" />
 
 </div>
 
