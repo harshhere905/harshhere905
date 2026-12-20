@@ -173,22 +173,53 @@
 
 > *Resume in, interview and report out: recruiting with AI help.*
 
-- Full-stack recruitment platform with **resume uploads** and **AI-assisted interview and report workflows** powered by the **Gemini API**
-- **JWT authentication** with **OTP email verification** using Brevo
-- 🌐 **[Live Demo](https://hire-sync-alpha-livid.vercel.app/)**
+| Feature | Description |
+|:---|:---|
+| 📄 **Resume Uploads** | Candidates upload resumes straight into the platform |
+| 🤖 **AI Interview Workflow** | Interview flow assisted by the **Gemini API** |
+| 📊 **AI Report Generation** | AI-assisted reports built from the interview workflow |
+| 🔑 **JWT Authentication** | Stateless, token-based access to protected routes |
+| 📧 **OTP Email Verification** | Email OTP sent through **Brevo** before account activation |
+| 🧱 **Full MERN Stack** | MongoDB, Express, React and Node.js, deployed on Vercel |
+
+```text
+ React Client ──► Express API ──► JWT + OTP (Brevo) ──► MongoDB
+                      │
+                      └──► Gemini API  ( AI interview + report workflows )
+```
+
+🌐 **[Live Demo](https://hire-sync-alpha-livid.vercel.app/)**
 
 <br/>
 
 ### 🧳 InfyTravel – Role-Based Travel Request System
-*Built during Infosys Java Full Stack Training*
+> *Built during Infosys Java Full Stack Training: one app, four roles, secured end to end.*
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 
-- Role-based workflow for **Employee, Manager, Auditor and Admin**, with a Spring Boot backend, JWT security and a React frontend
-- Contributed to the **Jenkins** CI implementation
+| Role | Responsibility |
+|:---|:---|
+| 👤 **Employee** | Raises travel requests |
+| 🧑‍💼 **Manager** | Reviews and approves requests |
+| 🕵️ **Auditor** | Audits travel requests |
+| 🛠️ **Admin** | Manages the system |
+
+| Feature | Description |
+|:---|:---|
+| 🔐 **JWT Security** | Role-based access control on every protected endpoint |
+| ☕ **Spring Boot Backend** | REST APIs for the travel request workflow |
+| ⚛️ **React Frontend** | Role-specific screens for each user type |
+| 🔧 **Jenkins CI** | Contributed to the Jenkins pipeline implementation |
+
+```text
+ React Client ──► Spring Boot REST API ──► JWT Security (role checks) ──► Workflow
+                                                                            
+                                  Jenkins CI builds and verifies each change
+```
 
 <br/>
 
