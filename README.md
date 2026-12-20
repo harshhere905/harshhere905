@@ -74,6 +74,11 @@
 ### **GenAI, DevOps & Tools**
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Mistral](https://img.shields.io/badge/Mistral_AI-FA520F?style=for-the-badge&logo=mistralai&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -107,6 +112,7 @@
 | 🔐 | **SecureAuth API** | Dual-token auth with rotation, sessions and OTP | Node.js · MongoDB · JWT | [Code](https://github.com/harshhere905/SecureAuth-API) |
 | 🤝 | **HireSync** | AI-powered recruitment platform | MERN · Gemini API | [Live Demo](https://hire-sync-alpha-livid.vercel.app/) |
 | 🧳 | **InfyTravel** | Role-based travel approval system | Java · Spring Boot · React | Infosys training project |
+| 🎬 | **GenAI Projects** | 4 mini projects: chatbot, extraction, news summarizer, PDF RAG | Python · LangChain · Gemini · Mistral | [Code](https://github.com/harshhere905/genai-projects-) |
 
 </div>
 
@@ -223,6 +229,37 @@
 
 <br/>
 
+### 🎬 GenAI Projects – LangChain & Generative AI Mini Projects
+> *A growing collection of hands-on projects, from prompts to a full RAG pipeline.*
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Mistral](https://img.shields.io/badge/Mistral_AI-FA520F?style=flat-square&logo=mistralai&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+| Project | What it does | Highlights |
+|:---|:---|:---|
+| 🤖 **ChatBot** | Chatbot that stays in character (Angry, Happy, Sad or Rude) for the whole conversation | Personality via `SystemMessage`, full chat history, CLI + Streamlit UI |
+| 🍿 **CineParse** | Turns a free-text paragraph about movies into clean, structured details | Pydantic-validated JSON, no hallucinated fields, handles multiple movies |
+| 📰 **Summify** | Live web search turned into a bullet-point news summary | Tavily search + Mistral, adjustable result count, source inspector |
+| 📄 **DocQuery** | Chat with your PDFs, answered only from the document | Full RAG pipeline with ChromaDB and local embeddings |
+
+**DocQuery, the RAG pipeline:**
+
+```text
+ PDF ──► Loader ──► Text Splitter ──► Embeddings (MiniLM, local) ──► ChromaDB
+                                                                        │
+ Question ──► Retriever (top relevant chunks) ◄─────────────────────────┘
+                   │
+                   └──► Mistral LLM ──► Answer grounded in your document
+```
+
+🔗 **[View Project](https://github.com/harshhere905/genai-projects-)**
+
+<br/>
+
 ---
 
 ## 📊 GitHub Stats
@@ -314,7 +351,7 @@
 <div align="center">
 
 **Data Structures & Algorithms** • **REST APIs** • **JWT / OTP Authentication** • **Problem Solving**
-**Full-Stack Development** • **RAG & Generative AI** • **Database Management** • **Git Workflows**
+**Full-Stack Development** • **RAG & Generative AI** • **LangChain** • **Database Management** • **Git Workflows**
 **Learning:** Distributed Systems • Machine Learning • Linux
 
 </div>
