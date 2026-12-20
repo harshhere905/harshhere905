@@ -198,16 +198,20 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=harshhere905&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=harshhere905&theme=tokyonight&hide_border=true" height="190" alt="GitHub streak" />
+</p>
 
-<br/><br/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/harshhere905/harshhere905/main/profile-summary-card-output/tokyonight/0-profile-details.svg" height="190" alt="Profile details" />
+  <img src="https://raw.githubusercontent.com/harshhere905/harshhere905/main/profile-summary-card-output/tokyonight/3-stats.svg" height="190" alt="GitHub stats" />
+</p>
 
-<img src="https://raw.githubusercontent.com/harshhere905/harshhere905/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="49%" alt="Profile details" />
-<img src="https://raw.githubusercontent.com/harshhere905/harshhere905/main/profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats" />
-
-<img src="https://raw.githubusercontent.com/harshhere905/harshhere905/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="32%" alt="Repos per language" />
-<img src="https://raw.githubusercontent.com/harshhere905/harshhere905/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="32%" alt="Most used languages" />
-<img src="https://raw.githubusercontent.com/harshhere905/harshhere905/main/profile-summary-card-output/tokyonight/4-productive-time.svg" width="32%" alt="Productive time" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/harshhere905/harshhere905/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="32%" alt="Repos per language" />
+  <img src="https://raw.githubusercontent.com/harshhere905/harshhere905/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="32%" alt="Most used languages" />
+  <img src="https://raw.githubusercontent.com/harshhere905/harshhere905/main/profile-summary-card-output/tokyonight/4-productive-time.svg" width="32%" alt="Productive time" />
+</p>
 
 </div>
 
