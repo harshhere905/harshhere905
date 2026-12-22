@@ -1,27 +1,28 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=220&section=header&text=Priyanshu%20Varshney&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Digital%20Specialist%20Engineer%20%40%20Infosys%20%7C%20Backend%20%2B%20GenAI&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
+<img src="assets/hero.svg" width="100%" alt="Priyanshu Varshney, Digital Specialist Engineer at Infosys, Backend and GenAI" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=Building+secure+backends+%26+GenAI+products;JWT+%C2%B7+OTP+%C2%B7+Ledger+Systems+%C2%B7+RAG+%C2%B7+Spring+AI;Winner+%40+Hacksquad+2023+%7C+Paper+%40+ICSADL+2026;Always+Learning+%E2%86%92+Growing+Every+Day" alt="Typing SVG" />
 
+<br/><br/>
+
+<a href="https://priyanshuvarshney.dev"><img src="assets/btn-portfolio.svg" height="56" alt="View my Portfolio, priyanshuvarshney.dev" /></a>
+
 <br/>
 
-<a href="mailto:itspriyanshu905@gmail.com?subject=Let's%20Collaborate%20🚀&body=Hi%20Priyanshu%2C%0A%0AI%20would%20like%20to%20connect%20with%20you%20for%20a%20potential%20opportunity.%0A%0AThanks!">
-  <img src="https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me" />
-</a>
-<a href="https://www.linkedin.com/in/priyanshu-varshney-bba715270/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://twitter.com/priyanshu905">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-</a>
+<a href="https://www.linkedin.com/in/priyanshu-varshney-bba715270/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>
+<a href="mailto:itspriyanshu905@gmail.com?subject=Let's%20Collaborate"><img src="assets/btn-email.svg" height="46" alt="Email me" /></a>
+<a href="https://twitter.com/priyanshu905"><img src="assets/btn-twitter.svg" height="46" alt="Twitter" /></a>
+
+<br/>
+
 <img src="https://komarev.com/ghpvc/?username=harshhere905&label=Profile%20Views&color=8957e5&style=for-the-badge" alt="Profile views" />
 
 </div>
 
----
+<br/>
 
-## 🚀 About Me
+<img src="assets/h-about.svg" alt="About Me" />
 
 <img align="right" alt="Coding" width="330" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif" />
 
@@ -37,11 +38,10 @@
 
 <br/>
 
----
+<img src="assets/h-stack.svg" alt="Tech Stack" />
 
-## 🛠️ Tech Stack
+**Languages**
 
-### **Languages**
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
@@ -50,7 +50,8 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=mysql&logoColor=white)
 
-### **Backend & Frameworks**
+**Backend & Frameworks**
+
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
@@ -58,20 +59,23 @@
 ![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-### **Frontend**
+**Frontend**
+
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### **Databases**
+**Databases**
+
 ![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### **GenAI, DevOps & Tools**
+**GenAI, DevOps & Tools**
+
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
@@ -87,9 +91,9 @@
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
----
+<br/>
 
-## 💼 Experience
+<img src="assets/h-experience.svg" alt="Experience" />
 
 | Role | Where | When |
 |:---|:---|:---|
@@ -100,9 +104,9 @@
 - 🧳 Completed Infosys Java Full Stack training and built **InfyTravel**, a multi-role travel approval system (Java, Spring Boot, React, JWT, Jenkins CI).
 - 🚗 Designed **AutoCare AI**, a RAG-based vehicle service and warranty assistant on **Spring AI**. It has citation-validated answers, role-based content access, PII redaction, audit logging, and similarity-threshold retrieval with safe fallback and escalation.
 
----
+<br/>
 
-## 📁 Featured Projects
+<img src="assets/h-projects.svg" alt="Featured Projects" />
 
 <div align="center">
 
@@ -134,15 +138,6 @@
 - 📧 Email alerts on account events via **Nodemailer (Gmail OAuth)**
 - 🌐 **[Live API](https://backend-ledger-f0dy.onrender.com)** · **[View Project](https://github.com/harshhere905/Backend-Ledger)**
 
-```text
- Client ──► Express Router ──► JWT Middleware ──► Controller ──► Service Layer
-                                                                      │
-                                     ┌────────────────────────────────┤
-                                     ▼                                ▼
-                          MongoDB (Atlas)                   Nodemailer (Gmail OAuth)
-              Users · Accounts · Transactions · Ledger          Email alerts on events
-```
-
 <br/>
 
 ### 🔐 SecureAuth API – Production-Ready Authentication System
@@ -169,6 +164,7 @@
 <br/>
 
 ### 🤝 HireSync – AI-Powered Recruitment Platform (MERN)
+> *Resume in, interview and report out: recruiting with AI help.*
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=flat-square&logo=mongodb&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
@@ -176,8 +172,6 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-> *Resume in, interview and report out: recruiting with AI help.*
 
 | Feature | Description |
 |:---|:---|
@@ -187,12 +181,6 @@
 | 🔑 **JWT Authentication** | Stateless, token-based access to protected routes |
 | 📧 **OTP Email Verification** | Email OTP sent through **Brevo** before account activation |
 | 🧱 **Full MERN Stack** | MongoDB, Express, React and Node.js, deployed on Vercel |
-
-```text
- React Client ──► Express API ──► JWT + OTP (Brevo) ──► MongoDB
-                      │
-                      └──► Gemini API  ( AI interview + report workflows )
-```
 
 🌐 **[Live Demo](https://hire-sync-alpha-livid.vercel.app/)**
 
@@ -221,12 +209,6 @@
 | ⚛️ **React Frontend** | Role-specific screens for each user type |
 | 🔧 **Jenkins CI** | Contributed to the Jenkins pipeline implementation |
 
-```text
- React Client ──► Spring Boot REST API ──► JWT Security (role checks) ──► Workflow
-                                                                            
-                                  Jenkins CI builds and verifies each change
-```
-
 <br/>
 
 ### 🎬 GenAI Projects – LangChain & Generative AI Mini Projects
@@ -246,23 +228,11 @@
 | 📰 **Summify** | Live web search turned into a bullet-point news summary | Tavily search + Mistral, adjustable result count, source inspector |
 | 📄 **DocQuery** | Chat with your PDFs, answered only from the document | Full RAG pipeline with ChromaDB and local embeddings |
 
-**DocQuery, the RAG pipeline:**
-
-```text
- PDF ──► Loader ──► Text Splitter ──► Embeddings (MiniLM, local) ──► ChromaDB
-                                                                        │
- Question ──► Retriever (top relevant chunks) ◄─────────────────────────┘
-                   │
-                   └──► Mistral LLM ──► Answer grounded in your document
-```
-
 🔗 **[View Project](https://github.com/harshhere905/genai-projects-)**
 
 <br/>
 
----
-
-## 📊 GitHub Stats
+<img src="assets/h-stats.svg" alt="GitHub Stats" />
 
 <div align="center">
 
@@ -283,9 +253,9 @@
 
 </div>
 
----
+<br/>
 
-## 🎓 Certifications
+<img src="assets/h-certs.svg" alt="Certifications" />
 
 <div align="center">
 
@@ -325,9 +295,9 @@
 
 </div>
 
----
+<br/>
 
-## 🏆 Honors & Achievements
+<img src="assets/h-honors.svg" alt="Honors and Achievements" />
 
 <div align="center">
 
@@ -344,9 +314,9 @@
 
 </div>
 
----
+<br/>
 
-## 💡 Core Competencies
+<img src="assets/h-core.svg" alt="Core Competencies" />
 
 <div align="center">
 
@@ -356,9 +326,9 @@
 
 </div>
 
----
+<br/>
 
-## 💬 Ask Me About
+<img src="assets/h-ask.svg" alt="Ask Me About" />
 
 <div align="center">
 
@@ -367,29 +337,25 @@
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
-## 🤝 Let's Build Something Together
+<img src="assets/h-contact.svg" alt="Let's Build Something Together" />
 
 **Open to collaboration, mentorship and new challenges.**
 
-<a href="mailto:itspriyanshu905@gmail.com?subject=Let's%20Collaborate%20🚀">
-  <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://www.linkedin.com/in/priyanshu-varshney-bba715270/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/harshhere905">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://twitter.com/priyanshu905">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-</a>
-<a href="https://www.reddit.com/user/itspriyanshu905">
-  <img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" />
-</a>
+<br/>
+
+<a href="https://priyanshuvarshney.dev"><img src="assets/btn-portfolio.svg" height="56" alt="View my Portfolio, priyanshuvarshney.dev" /></a>
+
+<br/>
+
+<a href="mailto:itspriyanshu905@gmail.com?subject=Let's%20Collaborate"><img src="assets/btn-email.svg" height="46" alt="Email me" /></a>
+<a href="https://www.linkedin.com/in/priyanshu-varshney-bba715270/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>
+<a href="https://github.com/harshhere905"><img src="assets/btn-github.svg" height="46" alt="GitHub" /></a>
+<a href="https://twitter.com/priyanshu905"><img src="assets/btn-twitter.svg" height="46" alt="Twitter" /></a>
+<a href="https://www.reddit.com/user/itspriyanshu905"><img src="assets/btn-reddit.svg" height="46" alt="Reddit" /></a>
 
 <br/><br/>
 
